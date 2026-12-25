@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://github.com/glad773/Lunavesk/releases/latest"><img src="https://img.shields.io/github/v/release/glad773/Lunavesk?style=for-the-badge&color=8B7BE0&label=version" alt="Latest version"></a>
   <a href="https://github.com/glad773/Lunavesk/releases"><img src="https://img.shields.io/github/downloads/glad773/Lunavesk/total?style=for-the-badge&color=8B7BE0" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/built%20with-Rust-CE6B3A?style=for-the-badge&logo=rust&logoColor=white" alt="Built with Rust">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1E1B3A?style=for-the-badge" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free-FFDB9E?style=for-the-badge" alt="Free">
 </p>
@@ -13,7 +14,7 @@
   <a href="https://creators.sa/tastev">Support me</a>
 </h3>
 
-Lunavesk puts beautiful clocks, dates, weather and more on your Windows desktop. Its colors follow your wallpaper, every piece goes where you want it, and the whole download is under 1 MB.
+Lunavesk puts beautiful clocks, dates, weather and more on your Windows desktop. It is **built with Rust** and very light. Its colors follow your wallpaper, every piece goes where you want it, and the whole download is under 1 MB.
 
 <p align="center"><img src="images/demo.webp" alt="Lunavesk themes on different wallpapers" width="880"></p>
 
@@ -24,8 +25,20 @@ Lunavesk puts beautiful clocks, dates, weather and more on your Windows desktop.
 - **Your fonts and your language:** use any font on your PC, and set days and months to English or Arabic
 - **Prayer times**, only if you want them, calculated on your own PC
 - **Extras:** weather, calendar, moon phase, music bars, system monitor, notes, and snow, rain, stars or fireflies
-- **Light:** nothing to install, and animations pause while you use another program
 - **No ads and no account**
+
+## Light by design
+
+Lunavesk is a native Windows program written in **Rust**, with no browser engine inside.
+
+| | |
+|---|---|
+| Download | Under 1 MB |
+| Program | One 1.5 MB file, nothing to install |
+| Memory | About 20 to 40 MB |
+| Processor | About 0% while you use another program, because animations pause |
+
+<sub>Memory and processor use were measured on one Windows 11 PC. Yours may differ.</sub>
 
 ## Themes
 
@@ -73,7 +86,7 @@ Turn off **Start with Windows** in Extras if you turned it on, quit from the moo
 
 ## العربية
 
-يضيف Lunavesk لسطح مكتبك ساعات وتواريخ وطقسًا وأشكالًا جمالية، تأخذ ألوانها من خلفيتك وتضعها في المكان الذي تريده. مجاني، وحجم تحميله أقل من 1 ميجابايت.
+**مبني بلغة Rust وخفيف جدًا.** يضيف Lunavesk لسطح مكتبك ساعات وتواريخ وطقسًا وأشكالًا جمالية، تأخذ ألوانها من خلفيتك وتضعها في المكان الذي تريده. مجاني، وحجم تحميله أقل من 1 ميجابايت.
 
 <p align="center"><img src="images/app-arabic.png" alt="واجهة Lunavesk بالعربية" width="820"></p>
 
@@ -84,7 +97,7 @@ Turn off **Start with Windows** in Extras if you turned it on, quit from the moo
 - **خطك ولغتك:** أي خط في جهازك، والأيام والشهور بالعربية أو الإنجليزية
 - **مواقيت الصلاة** لمن يريدها، وتُحسب على جهازك
 - **إضافات:** طقس وتقويم وطور القمر وموجات الموسيقى ومراقبة الجهاز وملاحظات، مع ثلج ومطر ونجوم ويراعات
-- **خفيف:** بلا تثبيت على الجهاز، وتتوقف الحركات عندما تستخدم برنامجًا آخر
+- **خفيف جدًا:** مبني بلغة Rust، ملف واحد حجمه 1.5 ميجابايت بلا تثبيت، ويستخدم نحو 20 إلى 40 ميجابايت من الذاكرة، وتتوقف حركاته عندما تستخدم برنامجًا آخر فلا يكاد يستهلك المعالج
 - **بلا إعلانات وبلا حساب**
 
 ### طريقة الاستخدام
