@@ -22,6 +22,7 @@ Lunavesk puts beautiful clocks, dates, weather and more on your Windows desktop.
 
 - **38 original themes** that take their colors from your wallpaper
 - **Move, resize and pin** every piece, or pin and unpin them all with one button
+- **Your design stays put:** nothing changes the theme you chose except you
 - **Your fonts and your language:** use any font on your PC, and set days and months to English or Arabic
 - **Prayer times**, only if you want them, calculated on your own PC
 - **Extras:** weather, calendar, moon phase, music bars, system monitor, notes, and snow, rain, stars or fireflies
@@ -94,6 +95,7 @@ Turn off **Start with Windows** in Extras if you turned it on, quit from the moo
 
 - **38 شكلًا أصليًا** تأخذ ألوانها من خلفيتك
 - **حرّك وكبّر وثبّت** أي قطعة، أو ثبّت الكل وفكّ الكل بزر واحد
+- **تصميمك ثابت:** لا يتغير الشكل الذي اخترته إلا بيدك
 - **خطك ولغتك:** أي خط في جهازك، والأيام والشهور بالعربية أو الإنجليزية
 - **مواقيت الصلاة** لمن يريدها، وتُحسب على جهازك
 - **إضافات:** طقس وتقويم وطور القمر وموجات الموسيقى ومراقبة الجهاز وملاحظات، مع ثلج ومطر ونجوم ويراعات
